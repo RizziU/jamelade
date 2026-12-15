@@ -11,6 +11,6 @@
     "test": "node --test login-email-assist.test.js login-email.test.js page-hook.test.js persistence.test.js security.test.js session-vault.test.js"
   },
   "devDependencies": {
-    "electron": "git+https://github.com/castlabs/electron-releases.git#8244344c33634d9323377c0d0fd1d9b7f9b69540"
+    "electron": "git+https://github.com/castlabs/electron-releases.git#8e5ec3a25bf03b02c8bb6a67712b7982e9affaca"
   }
 }
